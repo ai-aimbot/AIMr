@@ -18,6 +18,7 @@
 
 **An undetected, AI-driven aimbot built in Python. Works on any game with human-shaped models.**
 
+[![Buy AIMr](https://img.shields.io/badge/💎%20Buy%20AIMr%20(from%20$2.99)-22c55e?style=for-the-badge)](https://aimr.dev/ai-aimbot?utm_source=github&utm_medium=readme&utm_campaign=readme-refresh)
 [![Download](https://img.shields.io/badge/⬇%20Download%20Launcher-blueviolet?style=for-the-badge)](https://aimr.dev/lootlabs?url=launcher)
 [![Discord](https://dcbadge.limes.pink/api/server/b39SaRZAUx)](https://aimr.dev/discord)
 
@@ -29,7 +30,7 @@
 
 ## ✨ Free vs. Paid
 
-Want the full experience? The **paid version** — available exclusively in our [Discord](https://aimr.dev/discord) — includes significant upgrades across every category.
+Want the full experience? Get the **paid version** — day, week, month or Lifetime, one-time checkout — at [aimr.dev/ai-aimbot](https://aimr.dev/ai-aimbot?utm_source=github&utm_medium=readme&utm_campaign=readme-refresh). After checkout, create your license and download the build from [your account](https://aimr.dev/account?utm_source=github&utm_medium=readme&utm_campaign=readme-refresh). It includes significant upgrades across every category.
 
 ### 🖱️ Hardware Bypass
 - Arduino, MAKCU, KMBOX, and 2PC support
@@ -78,6 +79,6 @@ AIMr leverages modern AI and computer vision technologies to deliver a fast, acc
 <img src="https://i.imgur.com/NnGKeN9.png" alt="AIMr GUI2" align="right" height="120px">
 <img src="https://i.imgur.com/UNmCZg7.png" alt="AIMr GUI1" align="right" height="120px">
 
-|How to setup|Showcase (Click it)|
+|How to install|How to set up 2PC|
 | :-----------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------: |
-| [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/eRbrQaeyNZc/0.jpg)](https://youtu.be/eRbrQaeyNZc) | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/i2gDJevA0qk/0.jpg)](https://www.youtube.com/watch?v=i2gDJevA0qk) |
+| [![How to install AIMr](https://img.youtube.com/vi/lf5RX_ON4iM/0.jpg)](https://www.youtube.com/watch?v=lf5RX_ON4iM) | [![How to setup 2PC AI aimbot](https://img.youtube.com/vi/sQEasRLeNdg/0.jpg)](https://www.youtube.com/watch?v=sQEasRLeNdg) |
